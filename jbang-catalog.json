@@ -1,0 +1,470 @@
+{
+  "aliases": {
+    "acey_ducey": {
+      "script-ref": "01_Acey_Ducey/java/src/AceyDucey17.java",
+      "description": "Bet whether the next card falls between two dealt cards"
+    },
+    "amazing": {
+      "script-ref": "02_Amazing/java/AmazingGame.java",
+      "description": "Prints a random maze of your chosen size with one path through",
+      "sources": [
+        "02_Amazing/java/Amazing.java"
+      ]
+    },
+    "animal": {
+      "script-ref": "03_Animal/java/src/Animal.java",
+      "description": "Think of an animal; the computer asks questions and learns"
+    },
+    "awari": {
+      "script-ref": "04_Awari/java/AwariGame.java",
+      "description": "Ancient African stone-sowing board game (mancala) vs computer",
+      "sources": [
+        "04_Awari/java/Awari.java"
+      ]
+    },
+    "bagels": {
+      "script-ref": "05_Bagels/java/Bagels.java",
+      "description": "Guess a 3-digit number from PICO, FERMI and BAGELS clues",
+      "sources": [
+        "05_Bagels/java/BagelGame.java"
+      ]
+    },
+    "banner": {
+      "script-ref": "06_Banner/java/Banner.java",
+      "description": "Prints your message as a large banner"
+    },
+    "basketball": {
+      "script-ref": "07_Basketball/java/Basketball.java",
+      "description": "Captain Dartmouth College through a basketball game"
+    },
+    "batnum": {
+      "script-ref": "08_Batnum/java/src/BatNumGame.java",
+      "description": "Take objects from a pile; you set the rules for winning",
+      "sources": [
+        "08_Batnum/java/src/BatNum.java"
+      ]
+    },
+    "battle": {
+      "script-ref": "09_Battle/java/Battle.java",
+      "description": "Find and sink a hidden fleet on a 6x6 grid (Battleship)",
+      "sources": [
+        "09_Battle/java/Input.java",
+        "09_Battle/java/Sea.java",
+        "09_Battle/java/Ship.java"
+      ]
+    },
+    "blackjack": {
+      "script-ref": "10_Blackjack/java/src/Blackjack.java",
+      "description": "Las Vegas style Blackjack (21) for up to seven players",
+      "sources": [
+        "10_Blackjack/java/src/Card.java",
+        "10_Blackjack/java/src/Deck.java",
+        "10_Blackjack/java/src/Game.java",
+        "10_Blackjack/java/src/Player.java",
+        "10_Blackjack/java/src/ScoringUtils.java",
+        "10_Blackjack/java/src/UserIo.java"
+      ]
+    },
+    "bombardment": {
+      "script-ref": "11_Bombardment/java/src/BombardmentGame.java",
+      "description": "Hide four platoons on a 5x5 grid and bomb the computer's",
+      "sources": [
+        "11_Bombardment/java/src/Bombardment.java"
+      ]
+    },
+    "bombs_away": {
+      "script-ref": "12_Bombs_Away/java/src/BombsAwayGame.java",
+      "description": "Fly a World War II bombing mission",
+      "sources": [
+        "12_Bombs_Away/java/src/BombsAway.java"
+      ]
+    },
+    "bounce": {
+      "script-ref": "13_Bounce/java/Bounce.java",
+      "description": "Plots the flight of a bouncing ball"
+    },
+    "bowling": {
+      "script-ref": "14_Bowling/java/Bowling.java",
+      "description": "Ten-pin bowling for up to four players"
+    },
+    "boxing": {
+      "script-ref": "15_Boxing/java/BoxingGame.java",
+      "description": "Three-round Olympic boxing match against the computer",
+      "sources": [
+        "15_Boxing/java/Basic.java",
+        "15_Boxing/java/Boxing.java",
+        "15_Boxing/java/GameSession.java",
+        "15_Boxing/java/Player.java",
+        "15_Boxing/java/Punch.java"
+      ]
+    },
+    "bug": {
+      "script-ref": "16_Bug/java/src/BugGame.java",
+      "description": "Roll dice to draw a bug before the computer does",
+      "sources": [
+        "16_Bug/java/src/Bug.java",
+        "16_Bug/java/src/ComputerBug.java",
+        "16_Bug/java/src/Insect.java",
+        "16_Bug/java/src/PlayerBug.java"
+      ]
+    },
+    "bullfight": {
+      "script-ref": "17_Bullfight/java/Bullfight.java",
+      "description": "You are the matador: kill the bull or be killed"
+    },
+    "bullseye": {
+      "script-ref": "18_Bullseye/java/src/BullseyeGame.java",
+      "description": "Darts for up to 20 players; first to 200 points wins",
+      "sources": [
+        "18_Bullseye/java/src/Bullseye.java",
+        "18_Bullseye/java/src/Player.java",
+        "18_Bullseye/java/src/Shot.java"
+      ]
+    },
+    "bunny": {
+      "script-ref": "19_Bunny/java/src/Bunny.java",
+      "description": "Prints an ASCII picture of a bunny"
+    },
+    "buzzword": {
+      "script-ref": "20_Buzzword/java/src/Buzzword.java",
+      "description": "Generates educational-technology buzzword phrases",
+      "sources": [
+        "20_Buzzword/java/src/BuzzwordSupplier.java",
+        "20_Buzzword/java/src/UserInterface.java"
+      ]
+    },
+    "calendar": {
+      "script-ref": "21_Calendar/java/Calendar.java",
+      "description": "Prints a calendar for a year"
+    },
+    "change": {
+      "script-ref": "22_Change/java/src/ChangeGame.java",
+      "description": "Cashier that works out your change",
+      "sources": [
+        "22_Change/java/src/Change.java"
+      ]
+    },
+    "chemist": {
+      "script-ref": "24_Chemist/java/src/ChemistGame.java",
+      "description": "Dilute kryptocyanic acid with the right amount of water",
+      "sources": [
+        "24_Chemist/java/src/Chemist.java"
+      ]
+    },
+    "chief": {
+      "script-ref": "25_Chief/java/src/ChiefGame.java",
+      "description": "Arithmetic practice: think of a number, CHIEF guesses it",
+      "sources": [
+        "25_Chief/java/src/Chief.java"
+      ]
+    },
+    "chomp": {
+      "script-ref": "26_Chomp/java/Chomp.java",
+      "description": "Chomp the cookie but avoid the poison square"
+    },
+    "civil_war": {
+      "script-ref": "27_Civil_War/java/src/CivilWar.java",
+      "description": "Command the South in 14 American Civil War battles"
+    },
+    "combat": {
+      "script-ref": "28_Combat/java/Combat.java",
+      "description": "Split 72,000 troops across army, navy and air force and war"
+    },
+    "craps": {
+      "script-ref": "29_Craps/java/src/Craps.java",
+      "description": "Craps with standard Nevada table rules"
+    },
+    "cube": {
+      "script-ref": "30_Cube/java/src/Cube.java",
+      "description": "Cross a 3x3x3 cube while avoiding hidden landmines"
+    },
+    "depth_charge": {
+      "script-ref": "31_Depth_Charge/java/DepthCharge.java",
+      "description": "Hunt an enemy submarine with depth charges"
+    },
+    "diamond": {
+      "script-ref": "32_Diamond/java/Diamond.java",
+      "description": "Fills a page with diamond patterns"
+    },
+    "dice": {
+      "script-ref": "33_Dice/java/src/DiceGame.java",
+      "description": "Simulates many rolls of two dice and shows the distribution",
+      "sources": [
+        "33_Dice/java/src/Dice.java"
+      ]
+    },
+    "digits": {
+      "script-ref": "34_Digits/java/Digits.java",
+      "description": "The computer tries to predict your 'random' digits"
+    },
+    "flip_flop": {
+      "script-ref": "36_Flip_Flop/java/FlipFlop.java",
+      "description": "Flip a row of ten X's into O's"
+    },
+    "fur_trader": {
+      "script-ref": "38_Fur_Trader/java/src/FurTraderGame.java",
+      "description": "Lead a 1776 French fur-trading expedition",
+      "sources": [
+        "38_Fur_Trader/java/src/FurTrader.java",
+        "38_Fur_Trader/java/src/Pelt.java"
+      ]
+    },
+    "gomoko": {
+      "script-ref": "40_Gomoko/java/Gomoko.java",
+      "description": "Get five in a row on a board against the computer (Gomoku)"
+    },
+    "guess": {
+      "script-ref": "41_Guess/java/src/GuessGame.java",
+      "description": "Guess the computer's number with higher/lower clues",
+      "sources": [
+        "41_Guess/java/src/Guess.java"
+      ]
+    },
+    "gunner": {
+      "script-ref": "42_Gunner/java/Gunner.java",
+      "description": "Aim artillery elevation to hit a target"
+    },
+    "hammurabi": {
+      "script-ref": "43_Hammurabi/java/src/HamurabiGame.java",
+      "description": "Rule ancient Sumeria: trade land, feed people, plant grain",
+      "sources": [
+        "43_Hammurabi/java/src/Hamurabi.java"
+      ]
+    },
+    "hangman": {
+      "script-ref": "44_Hangman/java/Hangman.java",
+      "description": "Classic Hangman word guessing"
+    },
+    "hello": {
+      "script-ref": "45_Hello/java/Hello.java",
+      "description": "Chatty program that gives advice on your problems"
+    },
+    "hi-lo": {
+      "script-ref": "47_Hi-Lo/java/src/HiLoGame.java",
+      "description": "Guess the number to win the jackpot",
+      "sources": [
+        "47_Hi-Lo/java/src/HiLo.java"
+      ]
+    },
+    "high_iq": {
+      "script-ref": "48_High_IQ/java/src/HighIQGame.java",
+      "description": "Peg solitaire on a cross-shaped board",
+      "sources": [
+        "48_High_IQ/java/src/HighIQ.java"
+      ]
+    },
+    "horserace": {
+      "script-ref": "50_Horserace/java/Horserace.java",
+      "description": "Bet on a one-mile horse race for up to ten players"
+    },
+    "hurkle": {
+      "script-ref": "51_Hurkle/java/src/HurkleGame.java",
+      "description": "Find the hurkle hiding on a 10x10 grid using directions",
+      "sources": [
+        "51_Hurkle/java/src/Hurkle.java"
+      ]
+    },
+    "kinema": {
+      "script-ref": "52_Kinema/java/src/KinemaGame.java",
+      "description": "Kinematics quiz about a ball thrown in the air",
+      "sources": [
+        "52_Kinema/java/src/Kinema.java"
+      ]
+    },
+    "letter": {
+      "script-ref": "54_Letter/java/src/LetterGame.java",
+      "description": "Guess the computer's letter with alphabetic clues",
+      "sources": [
+        "54_Letter/java/src/Letter.java"
+      ]
+    },
+    "life": {
+      "script-ref": "55_Life/java/src/java/Life.java",
+      "description": "Conway's Game of Life"
+    },
+    "life_for_two": {
+      "script-ref": "56_Life_for_Two/java/LifeForTwo.java",
+      "description": "Two-player competitive version of Conway's Life"
+    },
+    "literature_quiz": {
+      "script-ref": "57_Literature_Quiz/java/src/LiteratureQuizGame.java",
+      "description": "Multiple-choice quiz on children's literature",
+      "sources": [
+        "57_Literature_Quiz/java/src/LiteratureQuiz.java"
+      ]
+    },
+    "love": {
+      "script-ref": "58_Love/java/src/Love.java",
+      "description": "Prints Robert Indiana's LOVE artwork with your message"
+    },
+    "mastermind": {
+      "script-ref": "60_Mastermind/java/Mastermind.java",
+      "description": "Crack the hidden color code (Master Mind)"
+    },
+    "math_dice": {
+      "script-ref": "61_Math_Dice/java/MathDice.java",
+      "description": "Addition drill using pictures of dice",
+      "sources": [
+        "61_Math_Dice/java/Die.java"
+      ]
+    },
+    "mugwump": {
+      "script-ref": "62_Mugwump/java/src/Mugwump.java",
+      "description": "Find four hidden mugwumps on a 10x10 grid by distance"
+    },
+    "name": {
+      "script-ref": "63_Name/java/Name.java",
+      "description": "Silly ice-breaker that plays with your name"
+    },
+    "nicomachus": {
+      "script-ref": "64_Nicomachus/java/src/Nicomachus.java",
+      "description": "Think of a number; the computer guesses it from remainders"
+    },
+    "number": {
+      "script-ref": "66_Number/java/2/Number.java",
+      "description": "One guess per round, points for getting close"
+    },
+    "one_check": {
+      "script-ref": "67_One_Check/java/OneCheck.java",
+      "description": "Checkers solitaire: jump until as few pieces as possible remain"
+    },
+    "orbit": {
+      "script-ref": "68_Orbit/java/Orbit.java",
+      "description": "Destroy an orbiting Romulan ship using polar coordinates"
+    },
+    "pizza": {
+      "script-ref": "69_Pizza/java/src/PizzaGame.java",
+      "description": "Deliver pizzas to the right address in Hyattsville",
+      "sources": [
+        "69_Pizza/java/src/Pizza.java"
+      ]
+    },
+    "poetry": {
+      "script-ref": "70_Poetry/java/Poetry.java",
+      "description": "Generates random Poe-like haiku style verse"
+    },
+    "poker": {
+      "script-ref": "71_Poker/java/Poker.java",
+      "description": "Draw poker against the computer"
+    },
+    "queen": {
+      "script-ref": "72_Queen/java/Queen.java",
+      "description": "Move a chess queen to the corner before the computer"
+    },
+    "reverse": {
+      "script-ref": "73_Reverse/java/Reverse.java",
+      "description": "Sort a list of numbers by reversing its prefix"
+    },
+    "rock_scissors_paper": {
+      "script-ref": "74_Rock_Scissors_Paper/java/src/RockScissors.java",
+      "description": "Rock, scissors, paper against the computer"
+    },
+    "roulette": {
+      "script-ref": "75_Roulette/java/iterative/Roulette.java",
+      "description": "American roulette wheel with many kinds of bets"
+    },
+    "russian_roulette": {
+      "script-ref": "76_Russian_Roulette/java/src/RussianRoulette.java",
+      "description": "Spin the chamber and pull the trigger; survive ten times"
+    },
+    "sine_wave": {
+      "script-ref": "78_Sine_Wave/java/src/SineWave.java",
+      "description": "Prints a sine wave made of words"
+    },
+    "slalom": {
+      "script-ref": "79_Slalom/java/Slalom.java",
+      "description": "Ski a slalom course through up to 25 gates"
+    },
+    "slots": {
+      "script-ref": "80_Slots/java/src/SlotsGame.java",
+      "description": "One-armed bandit slot machine",
+      "sources": [
+        "80_Slots/java/src/Slots.java"
+      ]
+    },
+    "splat": {
+      "script-ref": "81_Splat/java/src/Splat.java",
+      "description": "Open your parachute at the last moment without going splat"
+    },
+    "stars": {
+      "script-ref": "82_Stars/java/src/StarsGame.java",
+      "description": "Guess the number; more stars means closer",
+      "sources": [
+        "82_Stars/java/src/Stars.java"
+      ]
+    },
+    "stock_market": {
+      "script-ref": "83_Stock_Market/java/StockMarket.java",
+      "description": "Trade stocks starting with $10,000"
+    },
+    "super_star_trek": {
+      "script-ref": "84_Super_Star_Trek/java/SuperStarTrekGame.java",
+      "description": "Command the Enterprise and destroy the Klingon fleet",
+      "sources": [
+        "84_Super_Star_Trek/java/Enterprise.java",
+        "84_Super_Star_Trek/java/GalaxyMap.java",
+        "84_Super_Star_Trek/java/GameCallback.java",
+        "84_Super_Star_Trek/java/Util.java"
+      ]
+    },
+    "synonym": {
+      "script-ref": "85_Synonym/java/src/SynonymGame.java",
+      "description": "Vocabulary quiz: give a synonym for a word",
+      "sources": [
+        "85_Synonym/java/src/Synonym.java",
+        "85_Synonym/java/src/SynonymList.java"
+      ]
+    },
+    "target": {
+      "script-ref": "86_Target/java/Target.java",
+      "description": "Shoot a target in 3D space from the Enterprise"
+    },
+    "plot3d": {
+      "script-ref": "87_3-D_Plot/java/Plot3D.java",
+      "description": "Plots a 3D-looking family of curves"
+    },
+    "tic-tac-toe": {
+      "script-ref": "89_Tic-Tac-Toe/java/src/TicTacToe2.java",
+      "description": "Tic-tac-toe against the computer",
+      "sources": [
+        "89_Tic-Tac-Toe/java/src/Board.java"
+      ]
+    },
+    "tower": {
+      "script-ref": "90_Tower/java/Tower.java",
+      "description": "Solve the Towers of Hanoi"
+    },
+    "train": {
+      "script-ref": "91_Train/java/src/Train.java",
+      "description": "Speed-distance-time word problems"
+    },
+    "trap": {
+      "script-ref": "92_Trap/java/src/TrapGame.java",
+      "description": "Trap the mystery number between two guesses",
+      "sources": [
+        "92_Trap/java/src/Trap.java"
+      ]
+    },
+    "twentythree_matches": {
+      "script-ref": "93_23_Matches/java/TwentyThreeMatchesGame.java",
+      "description": "Take 1-3 matches; whoever takes the last one loses",
+      "sources": [
+        "93_23_Matches/java/CoinSide.java",
+        "93_23_Matches/java/Messages.java",
+        "93_23_Matches/java/TwentyThreeMatches.java"
+      ]
+    },
+    "war": {
+      "script-ref": "94_War/java/War.java",
+      "description": "The card game of War against the computer"
+    },
+    "weekday": {
+      "script-ref": "95_Weekday/java/Weekday.java",
+      "description": "Weekday you were born and how you spent your life so far"
+    },
+    "word": {
+      "script-ref": "96_Word/java/Word.java",
+      "description": "Guess a 5-letter word from letter clues (Hangman meets Bagels)"
+    }
+  }
+}
