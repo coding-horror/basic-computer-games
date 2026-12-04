@@ -37,6 +37,19 @@ To run from the command line, you will need a Java SDK (eg. [Oracle JDK](https:/
 
 or if you are **using JDK11 or later** you can now execute a self contained java file that has a main method directly with `java <filename>.java`.
 
+### JBang
+
+The Java versions are listed in [`jbang-catalog.json`](jbang-catalog.json), so with [JBang](https://www.jbang.dev) installed they can be run without compiling them first, including the ones made of multiple files:
+
+```
+jbang catalog list coding-horror/basic-computer-games
+jbang amazing@coding-horror/basic-computer-games
+```
+
+From a checkout of this repository, `jbang amazing` works too.
+
+When a new Java port is added, run `jbang 00_Utilities/jbang_catalog.java` from the repository root to add it to the catalog.
+
 ## javascript
 
 There are two ways of javascript implementations:
